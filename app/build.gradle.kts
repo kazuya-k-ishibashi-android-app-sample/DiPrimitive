@@ -40,6 +40,7 @@ android {
 
 dependencies {
     implementation(libs.material)
+    implementation(libs.play.services.location)
     implementation(libs.ktx)
     implementation(libs.activity)
     implementation(libs.appcompat)
